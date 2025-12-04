@@ -1,0 +1,10 @@
+org\example\PlaywrightFactory.class
+org\example\core\BasePage.class
+org\example\tests\SmokeTest.class
+org\example\pages\HomePage.class
+org\example\pages\SignUpPage.class
+org\example\core\Config.class
+org\example\pages\AccountCreatedPage.class
+org\example\tests\RegistrationTest.class
+org\example\tests\BaseTest.class
+org\example\utils\DataGenerator.class

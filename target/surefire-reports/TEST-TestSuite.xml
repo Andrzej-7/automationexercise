@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="50.273" tests="2" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1250"/>
+    <property name="java.class.path" value="C:\Projects\assessmentEY\target\test-classes;C:\Projects\assessmentEY\target\classes;C:\Users\PU886MU\.m2\repository\com\microsoft\playwright\playwright\1.56.0\playwright-1.56.0.jar;C:\Users\PU886MU\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\PU886MU\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\PU886MU\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\PU886MU\.m2\repository\com\microsoft\playwright\driver\1.56.0\driver-1.56.0.jar;C:\Users\PU886MU\.m2\repository\com\microsoft\playwright\driver-bundle\1.56.0\driver-bundle-1.56.0.jar;C:\Users\PU886MU\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\PU886MU\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\PU886MU\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\PU886MU\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\PU886MU\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\PU886MU\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\PU886MU\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\PU886MU\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\PU886MU\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\PU886MU\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\PU886MU\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\PU886MU\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\PU886MU\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\PU886MU\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\PU886MU\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\PU886MU\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\PU886MU\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\PU886MU\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\PU886MU\.m2\repository\io\qameta\allure\allure-testng\2.31.0\allure-testng-2.31.0.jar;C:\Users\PU886MU\.m2\repository\io\qameta\allure\allure-java-commons\2.31.0\allure-java-commons-2.31.0.jar;C:\Users\PU886MU\.m2\repository\io\qameta\allure\allure-model\2.31.0\allure-model-2.31.0.jar;C:\Users\PU886MU\.m2\repository\io\qameta\allure\allure-test-filter\2.31.0\allure-test-filter-2.31.0.jar;C:\Users\PU886MU\.m2\repository\org\slf4j\slf4j-simple\2.0.17\slf4j-simple-2.0.17.jar;C:\Users\PU886MU\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\PU886MU\.m2\repository\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\PU886MU\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\PU886MU\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\PU886MU\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;"/>
+    <property name="java.vm.vendor" value="Amazon.com Inc."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://aws.amazon.com/corretto/"/>
+    <property name="user.timezone" value="Europe/Warsaw"/>
+    <property name="user.country.format" value="PL"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Projects\jdk21.0.1_12\bin"/>
+    <property name="sun.java.command" value="C:\Users\PU886MU\AppData\Local\Temp\surefire5202232630064109872\surefirebooter-20251203123210474_3.jar C:\Users\PU886MU\AppData\Local\Temp\surefire5202232630064109872 2025-12-03T12-32-10_168-jvmRun1 surefire-20251203123210474_1tmp surefire_0-20251203123210474_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Projects\assessmentEY\target\test-classes;C:\Projects\assessmentEY\target\classes;C:\Users\PU886MU\.m2\repository\com\microsoft\playwright\playwright\1.56.0\playwright-1.56.0.jar;C:\Users\PU886MU\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\PU886MU\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\PU886MU\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\PU886MU\.m2\repository\com\microsoft\playwright\driver\1.56.0\driver-1.56.0.jar;C:\Users\PU886MU\.m2\repository\com\microsoft\playwright\driver-bundle\1.56.0\driver-bundle-1.56.0.jar;C:\Users\PU886MU\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\PU886MU\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\PU886MU\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\PU886MU\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\PU886MU\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\PU886MU\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\PU886MU\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\PU886MU\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\PU886MU\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\PU886MU\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\PU886MU\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\PU886MU\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\PU886MU\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\PU886MU\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\PU886MU\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\PU886MU\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\PU886MU\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\PU886MU\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\PU886MU\.m2\repository\io\qameta\allure\allure-testng\2.31.0\allure-testng-2.31.0.jar;C:\Users\PU886MU\.m2\repository\io\qameta\allure\allure-java-commons\2.31.0\allure-java-commons-2.31.0.jar;C:\Users\PU886MU\.m2\repository\io\qameta\allure\allure-model\2.31.0\allure-model-2.31.0.jar;C:\Users\PU886MU\.m2\repository\io\qameta\allure\allure-test-filter\2.31.0\allure-test-filter-2.31.0.jar;C:\Users\PU886MU\.m2\repository\org\slf4j\slf4j-simple\2.0.17\slf4j-simple-2.0.17.jar;C:\Users\PU886MU\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\PU886MU\.m2\repository\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\PU886MU\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\PU886MU\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\PU886MU\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\PU886MU"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-10-17"/>
+    <property name="java.home" value="C:\Projects\jdk21.0.1_12"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Projects\assessmentEY"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\PU886MU\AppData\Local\Temp\surefire5202232630064109872\surefirebooter-20251203123210474_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.1+12-LTS"/>
+    <property name="user.name" value="PU886MU"/>
+    <property name="stdout.encoding" value="Cp1250"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Corretto-21.0.1.12.1"/>
+    <property name="localRepository" value="C:\Users\PU886MU\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/corretto/corretto-21/issues/"/>
+    <property name="java.io.tmpdir" value="C:\Users\PU886MU\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.1"/>
+    <property name="user.dir" value="C:\Projects\assessmentEY"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="user.language.format" value="pl"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1250"/>
+    <property name="java.library.path" value="C:\Projects\jdk21.0.1_12\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Projects\jdk21.0.1_12\bin;C:\Projects\jdk21.0.1_12;C:\Projects\gradle-8.5\bin;C:\Projects\apache-maven-3.9.9\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Projects\edgeDevDriver;;C:\Program Files\Docker\Docker\resources\bin;C:\Users\PU886MU\AppData\Local\Microsoft\WindowsApps;C:\Users\PU886MU\AppData\Local\JetBrains\IntelliJ IDEA Community Edition 2024.3.5\bin;;C:\Users\PU886MU\AppData\Local\Programs\Git\cmd;C:\Projects\jdk-21.0.1_12\bin;C:\Users\PU886MU\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\PU886MU\AppData\Roaming\npm;C:\Users\PU886MU\AppData\Local\GitHubDesktop\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1250"/>
+    <property name="java.vendor" value="Amazon.com Inc."/>
+    <property name="java.vm.version" value="21.0.1+12-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="userRegistrationFlow" classname="org.example.tests.RegistrationTest" time="30.547">
+    <failure message="Error {&#10;  message=&apos;Timeout 30000ms exceeded.&#10;  name=&apos;TimeoutError&#10;  stack=&apos;TimeoutError: Timeout 30000ms exceeded.&#10;    at ProgressController.run (C:\Users\PU886MU\AppData\Local\Temp\playwright-java-3324372357667315528\package\lib\server\progress.js:68:28)&#10;    at FrameDispatcher._runCommand (C:\Users\PU886MU\AppData\Local\Temp\playwright-java-3324372357667315528\package\lib\server\dispatchers\dispatcher.js:95:31)&#10;    at DispatcherConnection.dispatch (C:\Users\PU886MU\AppData\Local\Temp\playwright-java-3324372357667315528\package\lib\server\dispatchers\dispatcher.js:329:39)&#10;}&#10;Call log:&#10;-   - waiting for locator(&quot;a[href=&apos;/login&apos;]&quot;)&#10;-     - locator resolved to &lt;a href=&quot;/login&quot;&gt;…&lt;/a&gt;&#10;-   - attempting click action&#10;-     2 × waiting for element to be visible, enabled and stable&#10;-       - element is visible, enabled and stable&#10;-       - scrolling into view if needed&#10;-       - done scrolling&#10;-       - &lt;div class=&quot;fc-dialog-overlay&quot;&gt;&lt;/div&gt; from &lt;div class=&quot;fc-consent-root&quot;&gt;…&lt;/div&gt; subtree intercepts pointer events&#10;-     - retrying click action&#10;-     - waiting 20ms&#10;-     2 × waiting for element to be visible, enabled and stable&#10;-       - element is visible, enabled and stable&#10;-       - scrolling into view if needed&#10;-       - done scrolling&#10;-       - &lt;div class=&quot;fc-dialog-overlay&quot;&gt;&lt;/div&gt; from &lt;div class=&quot;fc-consent-root&quot;&gt;…&lt;/div&gt; subtree intercepts pointer events&#10;-     - retrying click action&#10;-       - waiting 100ms&#10;-     57 × waiting for element to be visible, enabled and stable&#10;-        - element is visible, enabled and stable&#10;-        - scrolling into view if needed&#10;-        - done scrolling&#10;-        - &lt;div class=&quot;fc-dialog-overlay&quot;&gt;&lt;/div&gt; from &lt;div class=&quot;fc-consent-root&quot;&gt;…&lt;/div&gt; subtree intercepts pointer events&#10;-      - retrying click action&#10;-        - waiting 500ms&#10;" type="com.microsoft.playwright.TimeoutError"><![CDATA[com.microsoft.playwright.TimeoutError: 
+Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\PU886MU\AppData\Local\Temp\playwright-java-3324372357667315528\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\PU886MU\AppData\Local\Temp\playwright-java-3324372357667315528\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\PU886MU\AppData\Local\Temp\playwright-java-3324372357667315528\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("a[href='/login']")
+-     - locator resolved to <a href="/login">…</a>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is visible, enabled and stable
+-       - scrolling into view if needed
+-       - done scrolling
+-       - <div class="fc-dialog-overlay"></div> from <div class="fc-consent-root">…</div> subtree intercepts pointer events
+-     - retrying click action
+-     - waiting 20ms
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is visible, enabled and stable
+-       - scrolling into view if needed
+-       - done scrolling
+-       - <div class="fc-dialog-overlay"></div> from <div class="fc-consent-root">…</div> subtree intercepts pointer events
+-     - retrying click action
+-       - waiting 100ms
+-     57 × waiting for element to be visible, enabled and stable
+-        - element is visible, enabled and stable
+-        - scrolling into view if needed
+-        - done scrolling
+-        - <div class="fc-dialog-overlay"></div> from <div class="fc-consent-root">…</div> subtree intercepts pointer events
+-      - retrying click action
+-        - waiting 500ms
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:241)
+	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:232)
+	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:164)
+	at com.microsoft.playwright.Locator.click(Locator.java:2500)
+	at org.example.core.BasePage.click(BasePage.java:16)
+	at org.example.pages.HomePage.goToSignupLogin(HomePage.java:15)
+	at org.example.tests.RegistrationTest.userRegistrationFlow(RegistrationTest.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 30000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 30000ms exceeded.
+    at ProgressController.run (C:\Users\PU886MU\AppData\Local\Temp\playwright-java-3324372357667315528\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\PU886MU\AppData\Local\Temp\playwright-java-3324372357667315528\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\PU886MU\AppData\Local\Temp\playwright-java-3324372357667315528\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("a[href='/login']")
+-     - locator resolved to <a href="/login">…</a>
+-   - attempting click action
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is visible, enabled and stable
+-       - scrolling into view if needed
+-       - done scrolling
+-       - <div class="fc-dialog-overlay"></div> from <div class="fc-consent-root">…</div> subtree intercepts pointer events
+-     - retrying click action
+-     - waiting 20ms
+-     2 × waiting for element to be visible, enabled and stable
+-       - element is visible, enabled and stable
+-       - scrolling into view if needed
+-       - done scrolling
+-       - <div class="fc-dialog-overlay"></div> from <div class="fc-consent-root">…</div> subtree intercepts pointer events
+-     - retrying click action
+-       - waiting 100ms
+-     57 × waiting for element to be visible, enabled and stable
+-        - element is visible, enabled and stable
+-        - scrolling into view if needed
+-        - done scrolling
+-        - <div class="fc-dialog-overlay"></div> from <div class="fc-consent-root">…</div> subtree intercepts pointer events
+-      - retrying click action
+-        - waiting 500ms
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:257)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+	... 40 more
+]]></failure>
+  </testcase>
+  <testcase name="homePageLoads" classname="org.example.tests.SmokeTest" time="0.036">
+    <system-out><![CDATA[Automation Exercise]]></system-out>
+  </testcase>
+</testsuite>

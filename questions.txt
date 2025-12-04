@@ -1,0 +1,40 @@
+1.FROM mcr.microsoft.com/playwright/java:v1.45.0
+  WORKDIR /app
+  COPY . .
+  RUN mvn clean install -DskipTests
+  CMD ["mvn", "test"]
+
+because it already has Java + browsers installed, so I don’t need to configure them manually
+
+2.docker build creates an image from a Dockerfile.
+  docker run runs a container from an image.
+  docker-compose up  starts multiple containers
+
+3.I would use a prebuilt image that already includes Chrome/Firefox
+
+4.Checkout – download code from Git
+  Install – install dependencies
+  Build – build the project
+  Test – run automated tests.
+  Report – generate test reports.
+  Publish – save artifacts and send notifications.
+
+5. Use Jenkins parallel steps or TestNG/Playwright parallel settings. Benefits: faster test execution.
+
+6. Add retries.
+   Improve waits.
+   Make tests independent.
+
+7. A container runs a single process.
+   A pod is a wrapper that can contain one or more containers.
+   Kubernetes automatically scales them
+
+8. I would deploy the official Selenium Grid or Playwright images on a cloud service (AWS/GCP/Azure) using Kubernetes or Docker.
+
+9. ChatGPT Codex agent. github copilot
+They help with writing code faster, fixing syntax issues
+
+10.Generate test cases.
+   Analyze logs and show root causes.
+   Suggest locators.
+   Convert manual scenarios to automated steps.

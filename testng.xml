@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Automation suite" verbose="1" parallel="false">
+    <test name="E2E">
+        <classes>
+            <class name="org.example.tests.RegistrationTest"/>
+            <class name="org.example.tests.CategoryNavigationTest"/>
+            <class name="org.example.tests.ProductSelectionTest"/>
+            <class name="org.example.tests.CheckoutAndPayTest"/>
+        </classes>
+    </test>
+
+</suite>
